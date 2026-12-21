@@ -1,16 +1,27 @@
-## Hi there 👋
+# Fabio Tinelli
 
-<!--
-**fabiotinelli/fabiotinelli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sono un fotografo professionista a Bari e sviluppo plugin WordPress e web app. Lavoro su progetti WordPress, SEO e automazioni con l'AI.
 
-Here are some ideas to get you started:
+## Competenze
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Sviluppo di plugin e temi WordPress, anche con licenza
+- Web app in Node e PHP, con database PostgreSQL (Supabase)
+- Gestione di hosting, domini, VPS, staging e migrazioni
+- SEO locale e Google Search Console
+- Server MCP e integrazione dell'AI nei siti
+
+## Progetti
+
+- **[Lavoro Chiaro](https://github.com/fabiotinelli/lavoro-chiaro)**: strumento gratuito per capire busta paga, ferie e contratto, per Claude, ChatGPT e Gemini. Open source, licenza MIT.
+- **[Social Events](https://www.socialevent.it)**: plugin WordPress per creare il social privato di un evento (matrimoni, diciottesimi, battesimi, comunioni).
+- **License Manager**: gestione delle licenze di Social Events.
+- **Gestione Accessi**: registro di cantiere con ingressi, presenze e anagrafiche, installabile sul telefono.
+- **Aura Fleet**: gestione della flotta aziendale, con area separata per ogni cliente.
+- **Collegio Manager**: gestionale web.
+- **FT Bilingual Articles**: plugin WordPress per pubblicare articoli in due lingue.
+- **Tema WordPress con aggiornamenti firmati**.
+- **Server MCP per WordPress**: collega gli assistenti AI ai siti.
+
+## Contatti
+
+[fotografobari.it](https://www.fotografobari.it)
