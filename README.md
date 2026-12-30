@@ -13,6 +13,7 @@ Sono un fotografo professionista a Bari e sviluppo plugin WordPress e web app. L
 ## Progetti
 
 - **[Lavoro Chiaro](https://github.com/fabiotinelli/lavoro-chiaro)**: strumento gratuito per capire busta paga, ferie e contratto, per Claude, ChatGPT e Gemini. Open source, licenza MIT.
+- **[Designer UX UI](https://github.com/fabiotinelli/designer-ux-ui)** è una skill in italiano per progettare e rifinire le interfacce di siti, gestionali e app. Include un esempio interattivo da provare offline.
 - **[Social Events](https://www.socialevent.it)**: plugin WordPress per creare il social privato di un evento (matrimoni, diciottesimi, battesimi, comunioni).
 - **License Manager**: gestione delle licenze di Social Events.
 - **Gestione Accessi**: registro di cantiere con ingressi, presenze e anagrafiche, installabile sul telefono.
